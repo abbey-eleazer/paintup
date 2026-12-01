@@ -12,7 +12,7 @@ export const NavBar = () => {
     <>
       <nav className="w-full flex justify-end items-center px-4 ">
         <ul className="flex gap-2 justify-between items-center w-full text-center">
-          <NavLink to="/estimate" className={getNavClass}>
+          <NavLink to="/estimates" className={getNavClass}>
             <li>Estimate</li>
           </NavLink>
 

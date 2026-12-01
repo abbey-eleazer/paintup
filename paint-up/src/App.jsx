@@ -1,10 +1,11 @@
 import { NavBar } from "./components/navBar";
 import { NetworkBadge } from "./components/NetworkBadge";
 import { Routes, Route } from "react-router";
-import { Estimator } from "./features/estimator";
+import { EstimatePage } from "./features/estimator/estimatePage";
 import { Sites } from "./features/sites";
 import { Inventory } from "./features/inventory";
 import { Team } from "./features/team";
+// import { EstimateList } from "./features/estimator/estimateList";
 
 function App() {
   return (
@@ -13,7 +14,8 @@ function App() {
         <NetworkBadge />
         <div className="flex-1 w-full flex-col gap-4 ">
           <Routes>
-            <Route path="/estimate" element={<Estimator />} />
+            {/* <Route path="/estimates" element={<EstimateList />} /> */}
+            <Route path="/estimates" element={<EstimatePage />} />
             <Route path="/sites" element={<Sites />} />
             <Route path="/inventory" element={<Inventory />} />
             <Route path="/teams" element={<Team />} />
