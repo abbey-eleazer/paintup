@@ -1,5 +1,5 @@
 import { NavBar } from "./components/navBar";
-import { NetworkBadge } from "./components/NetworkBadge";
+import { NetworkBadge } from "./components/networkBadge";
 import { Routes, Route } from "react-router";
 import { EstimatePage } from "./features/estimator/estimatePage";
 import { Sites } from "./features/sites";
