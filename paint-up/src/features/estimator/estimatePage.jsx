@@ -131,7 +131,7 @@ export const EstimatePage = () => {
   // VIEW 1: MY ESTIMATES LIST (Entry Screen from V2 Wireframe)
   if (view === "list") {
     return (
-      <div className="w-sm space-y-4 pb-6">
+      <div className="w-sm px-3 space-y-4 pb-6">
         <div className="flex items-center justify-between">
           <h1 className="text-xl font-extrabold text-gray-900">My Estimates</h1>
           <span className="text-xs font-medium text-gray-500">
@@ -150,7 +150,7 @@ export const EstimatePage = () => {
             </p>
           </div>
         ) : (
-          <div className="w-sm space-y-3">
+          <div className=" space-y-3">
             {savedEstimates.map((est) => (
               <div
                 key={est.estimateId}
@@ -242,7 +242,7 @@ export const EstimatePage = () => {
           <button
             type="button"
             onClick={() => setView("list")}
-            className="text-xs font-bold text-gray-600 underline"
+            className="text-xs font-bold text-black bg-orange-400 py-1.5 px-4 rounded-full "
           >
             My Estimates ({savedEstimates?.length || 0})
           </button>
@@ -397,7 +397,7 @@ export const EstimatePage = () => {
           <p>Items ( {items.length} )</p>
         </div>
 
-        <div className="w-38">
+        <div className="w-48">
           <p>Grand Total: Ghc {grandTotalGhs.toFixed(2)}</p>
         </div>
       </div>
