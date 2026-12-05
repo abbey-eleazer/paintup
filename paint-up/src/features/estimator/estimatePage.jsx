@@ -131,7 +131,7 @@ export const EstimatePage = () => {
   // VIEW 1: MY ESTIMATES LIST (Entry Screen from V2 Wireframe)
   if (view === "list") {
     return (
-      <div className="space-y-4 pb-6">
+      <div className="w-sm space-y-4 pb-6">
         <div className="flex items-center justify-between">
           <h1 className="text-xl font-extrabold text-gray-900">My Estimates</h1>
           <span className="text-xs font-medium text-gray-500">
@@ -150,7 +150,7 @@ export const EstimatePage = () => {
             </p>
           </div>
         ) : (
-          <div className="space-y-3">
+          <div className="w-sm space-y-3">
             {savedEstimates.map((est) => (
               <div
                 key={est.estimateId}
@@ -236,8 +236,8 @@ export const EstimatePage = () => {
   // VIEW 4: INSTANT ESTIMATOR FORM
   return (
     <>
-      <div className="space-y-2.5 pb-6">
-        <div className="flex items-center justify-between">
+      <div className=" mx-auto w-sm space-y-2.5 pb-6">
+        <div className="flex items-center justify-between px-3">
           <h1 className="text-lg font-extrabold text-gray-900">New Estimate</h1>
           <button
             type="button"
@@ -249,7 +249,7 @@ export const EstimatePage = () => {
         </div>
 
         {/* Client Details Card */}
-        <div className="space-y-2 rounded-2xl border border-gray-200 bg-white py-3 px-4 shadow-sm">
+        <div className="space-y-2 rounded-2xl border border-gray-200 bg-white py-3 px-4 mx-2 shadow-sm">
           <h2 className="text-sm font-bold text-gray-800">
             Client&apos;s Details
           </h2>
@@ -280,7 +280,7 @@ export const EstimatePage = () => {
         {/* Add Material Items Card */}
         <form
           onSubmit={handleAddItem}
-          className="space-y-2 rounded-2xl border border-gray-200 bg-white py-3 px-4 shadow-sm"
+          className="mx-2 space-y-2 rounded-2xl border border-gray-200 bg-white py-3 px-4 shadow-sm"
         >
           <h2 className="text-sm font-bold text-gray-800">Add Items:</h2>
           <input
@@ -343,7 +343,7 @@ export const EstimatePage = () => {
               </button>
 
               {/* Logistics & Labor Fees */}
-              <div className="w-full flex items-center gap-10 pt-2">
+              <div className="">
                 <div className="">
                   <label className="mb-1 block text-xs font-semibold text-gray-700">
                     Transportation Ghc:
@@ -357,7 +357,7 @@ export const EstimatePage = () => {
                     placeholder="0.00"
                     value={transportGhs}
                     onChange={(e) => setTransportGhs(e.target.value)}
-                    className="h-11 rounded-xl border border-gray-300 bg-white px-3 text-sm focus:border-orange-500 focus:outline-none"
+                    className=" h-11 rounded-xl border border-gray-300 bg-white px-3 text-sm focus:border-orange-500 focus:outline-none"
                   />
                 </div>
                 <div className="">
@@ -392,12 +392,14 @@ export const EstimatePage = () => {
         </form>
       </div>
 
-      <div className="flex w-full items-center justify-between gap-4 rounded-2xl pb-4 -mt-1">
-        <div className="w-1/2 py-1 text-center rounded-xl bg-orange-400 ">
+      <div className=" mx-5 flex items-center gap-4 rounded-2xl pb-4 -mt-1">
+        <div className="w-26 py-1 text-center rounded-xl bg-orange-400 ">
           <p>Items ( {items.length} )</p>
         </div>
 
-        <p>Grand Total: Ghc {grandTotalGhs.toFixed(2)}</p>
+        <div className="w-38">
+          <p>Grand Total: Ghc {grandTotalGhs.toFixed(2)}</p>
+        </div>
       </div>
     </>
   );
