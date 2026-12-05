@@ -119,7 +119,7 @@ export default function QuotePreviewSheet({
 
         {/* Itemized Materials Table */}
         <div className="overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm">
-          <div className="grid grid-cols-12 bg-gray-100 px-3 py-2.5 text-xs font-bold uppercase text-gray-700">
+          <div className="grid grid-cols-12 bg-gray-300 px-3 py-2.5 text-xs font-bold uppercase text-gray-700">
             <div className="col-span-5">Item</div>
             <div className="col-span-2 text-center">Qty</div>
             <div className="col-span-2 text-right">Price</div>
@@ -135,7 +135,7 @@ export default function QuotePreviewSheet({
               {items.map((item) => (
                 <div
                   key={item.estimateItemId}
-                  className="grid grid-cols-12 items-center px-3 py-2.5 text-sm text-gray-800"
+                  className="grid grid-cols-12 even:bg-gray-50 items-center px-3 py-2.5 text-sm text-gray-800"
                 >
                   <div className="col-span-5 truncate pr-1 font-medium">
                     {item.materialName}
@@ -202,12 +202,12 @@ export default function QuotePreviewSheet({
       {/* =====================================================
           THUMB-ZONE ACTION BUTTONS (Excluded from Snapshot)
          ===================================================== */}
-      <div className="flex gap-3 pt-1">
+      <div className="w-sm px-4 justify-between flex pt-1">
         <button
           type="button"
           onClick={onBack}
           disabled={isExporting}
-          className="min-h-12 flex-1 rounded-full border border-gray-300 bg-white font-bold text-gray-800 shadow-sm active:scale-98 disabled:opacity-50"
+          className="min-h-12 w-28 rounded-full border border-gray-300 bg-white font-bold text-gray-800 shadow-sm active:scale-98 disabled:opacity-50"
         >
           Back
         </button>
@@ -217,7 +217,7 @@ export default function QuotePreviewSheet({
             type="button"
             onClick={() => onSave(true)}
             disabled={isExporting}
-            className="min-h-12 flex-1 rounded-full bg-gray-900 font-bold text-white shadow-sm active:scale-98 disabled:opacity-50"
+            className="min-h-12 w-28 rounded-full bg-gray-900 font-bold text-white shadow-sm active:scale-98 disabled:opacity-50"
           >
             Save
           </button>
@@ -227,9 +227,9 @@ export default function QuotePreviewSheet({
           type="button"
           onClick={handleShareImage}
           disabled={isExporting}
-          className="min-h-12 flex-1 rounded-full bg-green-600 font-bold text-white shadow-sm active:scale-98 disabled:opacity-50"
+          className="min-h-12 w-28 rounded-full bg-green-600 font-bold text-white shadow-sm active:scale-98 disabled:opacity-50"
         >
-          {isExporting ? "Generating..." : "Share Image"}
+          {isExporting ? "Generating..." : "Share"}
         </button>
       </div>
     </div>
