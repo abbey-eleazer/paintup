@@ -2,8 +2,10 @@ import { NavBar } from "./components/navBar";
 import { NetworkBadge } from "./components/networkBadge";
 import { Routes, Route } from "react-router";
 import { EstimatePage } from "./features/estimator/estimatePage";
-import { Sites } from "./features/sites";
-import { Inventory } from "./features/inventory";
+// import { Sites } from "./features/sites/sitePage";
+// import { Inventory } from "./features/inventory/inventoryPage";
+import { SitePage } from "./features/sites/sitePage";
+import { InventoryPage } from "./features/inventory/inventoryPage1";
 import { Team } from "./features/team";
 // import { EstimateList } from "./features/estimator/estimateList";
 
@@ -16,12 +18,12 @@ function App() {
           <Routes>
             {/* <Route path="/estimates" element={<EstimateList />} /> */}
             <Route path="/estimates" element={<EstimatePage />} />
-            <Route path="/sites" element={<Sites />} />
-            <Route path="/inventory" element={<Inventory />} />
+            <Route path="/site" element={<SitePage />} />
+            <Route path="/inventory" element={<InventoryPage />} />
             <Route path="/teams" element={<Team />} />
           </Routes>
         </div>
-        <NavBar  />
+        <NavBar />
       </div>
     </>
   );

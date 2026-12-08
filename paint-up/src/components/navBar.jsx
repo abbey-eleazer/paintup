@@ -16,7 +16,7 @@ export const NavBar = () => {
             <li>Estimate</li>
           </NavLink>
 
-          <NavLink to="/sites" className={getNavClass}>
+          <NavLink to="/site" className={getNavClass}>
             <li>Site</li>
           </NavLink>
 
