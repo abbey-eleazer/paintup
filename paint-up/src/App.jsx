@@ -12,7 +12,7 @@ import { Team } from "./features/team";
 function App() {
   return (
     <>
-      <div className="max-w-md mx-auto min-h-screen py-4 flex flex-col items-center justify-between  ">
+      <div className="w-sm mx-auto min-h-screen py-4 flex flex-col items-center justify-between  ">
         <NetworkBadge />
         <div className="flex-1 w-full flex-col gap-4 ">
           <Routes>

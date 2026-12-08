@@ -190,7 +190,7 @@ export const SitePage = () => {
   // ==========================================
   return (
     <>
-      <div className="space-y-4 pb-6">
+      <div className="w-sm px-3 space-y-4 pb-6">
         <div className="flex items-center justify-between">
           <h1 className="text-xl font-extrabold text-gray-900">My Sites</h1>
           <span className="text-xs font-semibold text-gray-500">
